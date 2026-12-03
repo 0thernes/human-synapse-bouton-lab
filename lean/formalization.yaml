@@ -101,15 +101,15 @@ sources:
     author_endorsement: "not-contacted"
 
 related_formalizations:
-  - name: "grn-lean (Hill-kinetic gene-regulatory circuits in Lean 4)"
-    url: "https://github.com/marpaia/grn-lean"
+  - id: "https://github.com/marpaia/grn-lean"
     relationship: "prior-work"
-  - name: "Bobbin et al., Formalizing chemical physics using the Lean theorem prover (Digital Discovery 3:264, 2024)"
-    url: "https://doi.org/10.1039/D3DD00077J"
+    note: "grn-lean (Hill-kinetic gene-regulatory circuits in Lean 4)"
+  - id: "doi:10.1039/D3DD00077J"
     relationship: "prior-work"
-  - name: "Modelling and Verifying Neuronal Archetypes in Rocq (arXiv:2505.05362)"
-    url: "https://arxiv.org/abs/2505.05362"
+    note: "Bobbin et al., Formalizing chemical physics using the Lean theorem prover (Digital Discovery 3:264, 2024)"
+  - id: "arXiv:2505.05362"
     relationship: "prior-work"
+    note: "Modelling and Verifying Neuronal Archetypes in Rocq"
 
 classification:
   arxiv:
